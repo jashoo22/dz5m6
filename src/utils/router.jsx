@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router-dom";
 import ProtectedRoute from "../components/ProtectedRoute/ProtectedRoute";
 import { MainPage } from "../pages/MainPage";
 import SignIn from "../features/auth/sign-in/ui/SignIn";
+import SignUp from "../features/auth/sign-up/ui/SignUp.jsx";
 
 
 export const router = createBrowserRouter([
@@ -13,5 +14,6 @@ export const router = createBrowserRouter([
             { path: 'profile', element: <></>}
         ]
     },
-    { path: 'signin', element: <SignIn />}
+    { path: 'signin', element: <SignIn />},
+    { path: 'signup', element: <SignUp/> }
 ])
